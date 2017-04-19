@@ -1,0 +1,1 @@
+Apa itu thread dan proses 
